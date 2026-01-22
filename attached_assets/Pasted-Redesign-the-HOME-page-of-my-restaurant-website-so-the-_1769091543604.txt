@@ -1,0 +1,97 @@
+Redesign the HOME page of my restaurant website so the layout is clean, modern, and all key sections appear in the correct order without clutter.
+
+========================
+HERO SECTION (FIRST SCREEN – NO SCROLL)
+========================
+
+Hero section layout:
+- The entire hero section must fit within one screen on desktop (no scrolling).
+- Reduce height, padding, and spacing so everything is visible in one view.
+- Keep the red brand background.
+
+Left side – Hero content:
+- Display the main heading clearly:
+  “GOODNESS ROLLED WITH LOVE”
+- Below it, add this tagline on the SAME SCREEN:
+  “Welcome to Bomb Rolls and Bowls where every bite is a flavor bomb waiting to detonate!”
+- Ensure both heading and tagline are fully visible without overlap.
+
+White info card (left side):
+- Keep the white card compact and inside hero height.
+- Place the logo inside a BIG circular container at the top of the card.
+- Make the logo circle clearly visible and prominent.
+- Below the logo, display menu categories with BIG, bold text:
+  ROLLS • BOWLS • SALADS • PANINI
+- Font size should be larger and visually similar to the reference image style.
+- Display pricing text clearly:
+  “Starting from ₹100”
+- Add subtle animations:
+  - Fade-in / slide-up on load
+  - Slight pulse or emphasis on the price
+
+Right side – Hero images:
+- Show a 3-image square layout inside the hero section.
+- Display all 3 images at the same time.
+- One image should be highlighted (main focus).
+- The other two images should be smaller square thumbnails with shadow and reduced opacity.
+- Images should auto-loop so the highlighted image changes every few seconds.
+- All images must stay inside hero height (no overflow).
+- Rounded corners and soft shadows only.
+
+========================
+NAVBAR
+========================
+
+Navbar requirements:
+- Place navbar at the top.
+- Increase the logo size on the left side so it is clearly visible.
+- Menu items in navbar:
+  Home | About Us | Menu | Gallery | Reviews | Contact
+- Keep navbar clean, balanced, and readable.
+
+========================
+ABOUT US SECTION (BELOW HERO)
+========================
+
+About Us section placement:
+- Immediately below the hero section on the home page.
+- Use the same color theme and typography as the current website.
+
+About Us layout:
+- Two-column layout.
+- Left side: Text content.
+- Right side: Image (use the provided image).
+
+About Us content:
+- Heading: “Our Story”
+- Include the provided descriptive content in a readable paragraph format.
+- Keep tone warm, premium, and food-focused.
+- Add statistics styling similar to reference:
+  - 500+ Happy Customers
+  - 10,000+ Bowls Served
+  - 100% Natural Ingredients
+
+Button:
+- Add a “MORE ABOUT US” button below the text.
+- Button should be clearly visible and clickable.
+- Style it to match the website theme.
+
+About Us image:
+- Place the provided food image on the right side.
+- Image should be clean, well-aligned, and not oversized.
+- Maintain balance between text and image.
+
+========================
+OVERALL STYLE
+========================
+
+- Maintain brand colors (red, white, yellow accents).
+- Use bold, modern typography.
+- Avoid excessive spacing that causes scrolling.
+- Keep the design premium, clean, and visually engaging.
+- Ensure smooth visual flow from Hero → About Us.
+
+IMPORTANT:
+- Do not generate any code.
+- Only generate the updated UI design visually.
+- Use my uploaded images.

@@ -1,0 +1,49 @@
+Redesign the hero section of my restaurant website so that the entire hero section fits within one screen (no scrolling required).
+
+Hero section height & layout:
+- Reduce the overall height of the hero section.
+- Ensure the complete hero section (headline, white card, and images) is visible in one page without scrolling.
+- Adjust spacing, padding, and margins to make the hero compact but balanced.
+- Keep the hero visually strong but not oversized.
+
+Navbar logo:
+- Increase the size of the logo on the left side of the navbar.
+- Make the logo clearly visible and prominent.
+- Keep it inside a circular container if needed, but larger than current size.
+
+Left side content:
+- Ensure the hero tagline “GOODNESS ROLLED WITH LOVE” is fully visible without being cut off.
+- Reduce unnecessary vertical spacing.
+- Keep the text bold and readable.
+
+White info card (left):
+- Keep the white card compact and within hero height.
+- Place the logo in a large circular container inside the card.
+- Display menu categories:
+  Rolls • Bowls • Salads • Panini
+- Display pricing text clearly:
+  “Starting from ₹100”
+- Use subtle animations (fade-in or slight slide-up only).
+
+Right side image section (IMPORTANT):
+- Instead of full-height looping images, show a V-style 3-image layout.
+- Display 3 square images at the same time.
+- One image should be in focus (center or top) and highlighted.
+- The other two images should be smaller square thumbnails.
+- Add soft shadows and slight blur or opacity to the smaller images.
+- Images should auto-loop so that the highlighted image changes every few seconds.
+- Keep all images within the hero section height without overflow.
+
+Image styling:
+- All images should be square-shaped.
+- Use rounded corners and soft shadows.
+- Maintain proper spacing so images do not push the hero section height.
+
+Overall styling:
+- Use the existing red brand background.
+- Maintain strong contrast with white elements.
+- Keep the design clean, modern, and premium.
+- Ensure the hero section looks visually complete and fully visible in one screen on desktop.
+
+Do not generate any code.
+Only generate the updated UI design visually using my uploaded images.

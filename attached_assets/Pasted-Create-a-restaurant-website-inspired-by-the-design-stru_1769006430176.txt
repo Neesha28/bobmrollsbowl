@@ -1,0 +1,88 @@
+Create a restaurant website inspired by the design structure, layout, animations, and visual flow of the Rolls Mania website, but customized for a new brand called “Bomb Rolls and Bowls”.
+🔒 IMPORTANT CONSTRAINTS
+Do NOT copy code or text from any existing website
+Follow design structure, layout hierarchy, animation style, spacing, and UX flow only from website (https://www.rollsmania.com/)
+All content must be rewritten uniquely
+🧱 TECH STACK (MANDATORY)
+React (Vite)
+Tailwind CSS
+shadcn/ui components
+TanStack Query (React Query) for data fetching (mock APIs allowed)
+Framer Motion for animations
+
+
+🎨 BRANDING & COLORS
+Use ONLY the colors derived from the provided logo
+Extract primary, secondary, and accent colors from the logo
+Apply these colors consistently across:
+Navbar
+Buttons
+Highlights
+Hover states
+Background accents
+Fonts:
+Use modern, bold, clean food-brand fonts
+Headings: bold & impactful
+Body text: clean and readable
+
+🧭 WEBSITE STRUCTURE (FOLLOW THIS ORDER)
+1️⃣ Navbar
+Centered logo on desktop
+Left and right balanced menu items
+Transparent navbar on top
+Navbar background turns solid on scroll
+Mobile:
+Hamburger menu
+Full-screen slide-in menu
+Close (✕) icon at top
+
+
+2️⃣ Hero Section
+Large bold headline (food-focused)
+Short punchy tagline
+CTA buttons (Order Now / Explore Menu)
+Subtle animated entrance (fade + slide)
+Mobile:
+Center-aligned text
+Increased top spacing
+3️⃣ Category / Menu Preview Section
+Cards for:
+Rolls
+Bowls
+Combos
+Hover effects (scale + shadow)
+Smooth stagger animations on scroll
+4️⃣ Signature Items / Best Sellers
+Image + description layout
+Alternating left-right alignment
+Scroll-triggered animations
+5️⃣ About Brand Section
+Story of “Bomb Rolls and Bowls”
+Clean typography
+Soft background accent using brand colors
+6️⃣ Offers / Call-to-Action Banner
+High contrast section
+Bold text
+Animated button hover
+7️⃣ Footer
+Logo
+Quick links
+Address & contact
+Social icons
+Dark theme using brand palette
+🎥 ANIMATIONS (VERY IMPORTANT)
+Use Framer Motion:
+Page load animations (fade + slide)
+Scroll-based reveal animations
+Button hover micro-interactions
+Smooth navbar transitions on scroll
+Animations should feel:
+Premium
+Smooth
+Modern
+Not flashy or exaggerated
+
+📱 RESPONSIVENESS
+Fully responsive (mobile, tablet, desktop)
+Mobile-first approach
+No layout breaking on small screens

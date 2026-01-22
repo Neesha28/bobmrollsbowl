@@ -1,0 +1,391 @@
+1. REPLACE LOGO IMAGE
+Current: Logo is using an existing image file
+New: Replace with user-uploaded logo image
+Instructions:
+
+Find the current logo <img> tag in the navigation
+Replace the src attribute to point to: images/logo.png
+Keep the logo styling (white background circle, same dimensions)
+Ensure logo is clickable and links to homepage
+
+Code to update:
+html<!-- Find this in navigation -->
+<img src="old-logo-path" alt="Bomb Rolls & Bowls Logo">
+
+<!-- Replace with -->
+<img src="images/logo.png" alt="Bomb Rolls & Bowls Logo" class="logo">
+
+2. UPDATE NAVIGATION BAR - MAJOR REDESIGN
+Current Issues:
+
+Missing sections: Reviews, Gallery, Contact
+Navigation items aligned to left
+Needs to be centered like reference image 2
+
+New Navigation Requirements:
+Structure:
+[LOGO - Left]     [CENTER: Home | Menu | About | Gallery | Reviews | Contact]     [Order Now Button - Right]
+Navigation Items to Include (in exact order):
+
+Home
+Menu
+About
+Gallery
+Reviews
+Contact
+
+Styling Requirements:
+For Red Navbar (Image 1 & 3 style):
+cssNavbar:
+- Background: #E31E24 (red)
+- Padding: 1rem 5%
+- Position: fixed/sticky
+- Width: 100%
+- Box-shadow: 0 2px 10px rgba(0,0,0,0.1)
+
+Logo Section (Left):
+- Logo in white circle background
+- Size: 60px x 60px
+- Border-radius: 50%
+- Clickable, links to homepage
+
+Navigation Links (Center):
+- Display: flex
+- Justify-content: center
+- Align-items: center
+- Gap: 2.5rem between items
+- Font-size: 1rem
+- Font-weight: 600
+- Text-transform: uppercase
+- Color: white
+- Text-decoration: none
+- Transition: all 0.3s ease
+
+Hover Effect on Links:
+- Color changes to yellow (#FFD700)
+- OR add yellow underline (border-bottom: 2px solid #FFD700)
+
+Active Page:
+- Color: yellow (#FFD700)
+- OR add yellow underline
+
+Order Now Button (Right):
+- Background: white
+- Color: black or red (#E31E24)
+- Border: 2px solid white
+- Border-radius: 50px (pill shape)
+- Padding: 12px 35px
+- Font-weight: bold
+- Text-transform: uppercase
+- Hover: Background inverts (red bg, white text)
+For Dark Navbar Option (Image 2 style - Optional alternative):
+cssNavbar:
+- Background: #1a1a1a or rgba(0,0,0,0.9)
+- Keep same structure as above
+- Active page link in yellow (#FFD700)
+- Order Now button in red (#E31E24)
+Choose: Use RED navbar (#E31E24) as primary, but make it easy to switch to dark if needed.
+Responsive Behavior:
+cssDesktop (>1024px):
+- All items visible in a row
+- Logo left, nav center, button right
+
+Tablet (640px - 1024px):
+- Same as desktop but reduce gap between items
+
+Mobile (<640px):
+- Hamburger menu icon (right side)
+- Logo stays visible (left)
+- Navigation slides in from right/top when hamburger clicked
+- Full-screen menu overlay
+- Close icon (X) to close menu
+
+3. HERO SECTION - 3-IMAGE GALLERY FEATURE
+New Hero Design with Interactive Image Gallery:
+Layout:
+Left Side (50% width):
+- Hero text content
+- "ROLLIN' GOODNESS"
+- "GOODNESS ROLLED WITH LOVE"
+- Tagline/description
+- "ORDER NOW" button
+- Categories info (• ROLLS • BEVERAGES • SIDES)
+- Starting price badge (₹50)
+
+Right Side (50% width):
+- 3 food images in square frames
+- 1 large featured/active image
+- 2 smaller thumbnail images (shadowed/inactive)
+Image Gallery Behavior:
+Active/Featured Image:
+
+Large square container (500px x 500px on desktop)
+Border-radius: 15px
+Box-shadow: 0 10px 40px rgba(0,0,0,0.3)
+Z-index: 10 (appears in front)
+Full opacity (opacity: 1)
+Smooth border glow effect (optional)
+
+Inactive/Thumbnail Images:
+
+Smaller squares (200px x 200px on desktop)
+Positioned below or beside the main image
+Reduced opacity (opacity: 0.6)
+Grayscale filter or shadow overlay
+Box-shadow: 0 5px 20px rgba(0,0,0,0.5)
+Cursor: pointer
+Hover effect: opacity increases to 0.8
+
+Interaction:
+
+When user clicks a thumbnail image, it becomes the active/featured image
+Previous active image becomes a thumbnail
+Smooth transition animation (0.5s ease)
+Images swap positions with fade and scale effect
+
+Image Arrangement Options:
+Option 1 - Vertical Stack:
+[Large Featured Image]
+[Thumbnail 1] [Thumbnail 2]
+Option 2 - L-Shape:
+[Thumbnail 1]
+[Large Featured]
+[Thumbnail 2]
+Option 3 - Grid:
+[Thumbnail 1] [Large Featured]
+[Thumbnail 2]
+Choose Option 1 (Featured on top, thumbnails below in a row)
+Implementation Code Structure:
+javascript// Image gallery functionality
+const images = [
+  'images/hero-food-1.jpg',
+  'images/hero-food-2.jpg', 
+  'images/hero-food-3.jpg'
+];
+
+let activeIndex = 0;
+
+function setActiveImage(index) {
+  // Remove active class from all
+  // Add active class to clicked image
+  // Update active index
+  // Animate transition
+}
+
+// Add click listeners to thumbnails
+thumbnails.forEach((thumb, index) => {
+  thumb.addEventListener('click', () => setActiveImage(index));
+});
+
+// Optional: Auto-rotate every 5 seconds
+setInterval(() => {
+  activeIndex = (activeIndex + 1) % images.length;
+  setActiveImage(activeIndex);
+}, 5000);
+CSS for Image Gallery:
+css.hero-images-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.featured-image {
+  width: 500px;
+  height: 500px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  transition: all 0.5s ease;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.thumbnail-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.thumbnail-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  opacity: 0.6;
+  filter: brightness(0.7);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.thumbnail-image:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.thumbnail-image.active {
+  opacity: 1;
+  filter: brightness(1);
+  border: 3px solid #FFD700;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .featured-image {
+    width: 100%;
+    height: 300px;
+  }
+  
+  .thumbnail-image {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+4. HERO SECTION COMPLETE LAYOUT
+Background:
+
+Red (#E31E24) solid background
+OR red with subtle gradient overlay
+
+Layout Structure:
+html<section class="hero">
+  <div class="hero-container">
+    <!-- Left Content -->
+    <div class="hero-content">
+      <p class="hero-subtitle">ROLLIN' GOODNESS</p>
+      <h1 class="hero-title">
+        GOODNESS<br>
+        ROLLED<br>
+        WITH LOVE
+      </h1>
+      
+      <div class="hero-features">
+        <span>• ROLLS</span>
+        <span>• BEVERAGES</span>
+        <span>• SIDES</span>
+      </div>
+      
+      <div class="price-badge">
+        <span class="price-label">STARTING FROM</span>
+        <span class="price">₹ 50</span>
+      </div>
+      
+      <button class="cta-button-black">ORDER NOW</button>
+    </div>
+    
+    <!-- Right Image Gallery -->
+    <div class="hero-images">
+      <div class="hero-images-container">
+        <img src="images/hero-food-1.jpg" class="featured-image active" id="featured-img">
+        
+        <div class="thumbnail-container">
+          <img src="images/hero-food-2.jpg" class="thumbnail-image" data-index="1">
+          <img src="images/hero-food-3.jpg" class="thumbnail-image" data-index="2">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+IMAGES TO UPLOAD IN REPLIT
+Create an images folder in your Replit project and upload these 4 images:
+Required Images:
+
+logo.png
+
+Your Bomb Rolls & Bowls logo
+Recommended size: 200px x 200px (square)
+Format: PNG with transparent background preferred
+Will be displayed in white circle in navbar
+
+
+hero-food-1.jpg
+
+Primary hero image (will be featured/active by default)
+High-quality food photo (rolls, bowls, or panini)
+Recommended size: 1000px x 1000px (square)
+Format: JPG or PNG
+
+
+hero-food-2.jpg
+
+Secondary hero image (thumbnail 1)
+Different food item or angle
+Recommended size: 1000px x 1000px (square)
+Format: JPG or PNG
+
+
+hero-food-3.jpg
+
+Third hero image (thumbnail 2)
+Another food photo for variety
+Recommended size: 1000px x 1000px (square)
+Format: JPG or PNG
+
+
+
+Upload Instructions:
+
+In Replit, create a folder called images in the root directory
+Click on the images folder
+Click the 3 dots menu → "Upload file"
+Upload all 4 images with exact names as listed above
+Verify images are in: /images/logo.png, /images/hero-food-1.jpg, etc.
+
+
+COMPLETE IMPLEMENTATION SUMMARY
+Changes to Make:
+✅ Navigation Bar:
+
+Add 3 new menu items: Gallery, Reviews, Contact
+Center all navigation links
+Keep logo on left, Order button on right
+Update logo image source to uploaded file
+Add hover effects (yellow color)
+Make responsive with hamburger menu
+
+✅ Hero Section:
+
+Add 3-image interactive gallery on right side
+1 large featured image + 2 small thumbnails
+Click to swap active image
+Add shadow/opacity effects
+Smooth transitions
+Keep existing left content (text, button, features)
+
+✅ Images:
+
+Upload 4 images total (1 logo + 3 hero food images)
+All in images/ folder
+
+
+PRIORITY ORDER:
+
+First: Upload all 4 images to images/ folder
+Second: Update navbar structure and center navigation
+Third: Replace logo image source
+Fourth: Add hero image gallery with 3 images
+Fifth: Add JavaScript for image switching functionality
+Sixth: Test responsive behavior on mobile
+
+
+RESPONSIVE BEHAVIOR:
+Desktop (>1024px):
+
+Full layout as described
+3 images visible (1 large + 2 thumbnails)
+Navigation fully expanded
+
+Tablet (640-1024px):
+
+Reduce image sizes proportionally
+Keep 3-image layout
+May stack hero content and images vertically
+
+Mobile (<640px):
+
+Stack hero content above images
+Featured image: Full width, smaller height
+Show only 2 thumbnails in row below
+Hamburger menu for navigation

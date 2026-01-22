@@ -1,0 +1,53 @@
+Important: Keep the existing UI, colors, fonts, spacing, layout, and overall design exactly the same. Do NOT redesign, refactor, or restyle the page. Only apply the specific changes listed below.
+
+1. Adjust the white content box position (left side of hero section)
+
+Move the white section box (containing “ROLLS • BOWLS • SALADS • PANINI”, price, and Order Now button) slightly downward.
+
+Use the empty space available below so the layout feels balanced.
+
+Ensure the “Welcome to Bomb Rolls and Bowls where every bite is a flavour bomb waiting to detonate!” tagline is fully visible and readable without overlap.
+
+Do not change the size, width, design, or content of the white box.
+
+Only adjust vertical positioning (using margin, padding, or transform if required).
+
+2. Hero image section (right side) – show inactive images visually
+
+The hero section contains 3 images, where only 1 image is currently active and visible.
+
+Update the design so the other 2 inactive images are also visible to the user.
+
+The active image should remain clearly highlighted and in focus.
+
+The inactive images should appear partially visible beside or behind the active image (carousel / stacked / layered style).
+
+Apply a subtle visual difference to inactive images (such as reduced opacity, scale, blur, or depth) so users understand they are part of a slider.
+
+Do not remove or break existing slider functionality — only enhance the visual presentation.
+
+3. Mobile responsiveness (mandatory)
+
+Ensure all changes are fully mobile responsive.
+
+On smaller screens:
+
+Maintain proper spacing so the white box does not overlap text.
+
+Stack or resize elements appropriately without breaking the layout.
+
+Ensure hero images scale and position correctly, with inactive images still visible in a clean and non-cluttered way.
+
+Use responsive units, media queries, or flexible layouts as needed.
+
+Do not create separate designs for desktop and mobile — maintain the same design language across devices.
+
+Constraints (Very Important)
+
+Do not change navigation, colors, typography, button styles, or branding.
+
+Do not add new sections or unrelated animations.
+
+Do not modify content text.
+
+The result should look identical to the current design, only more balanced and visually clearer.
